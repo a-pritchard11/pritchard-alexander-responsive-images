@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/grid.css" rel="stylesheet" type="text/css">
+    <link href="css/main.css" rel="stylesheet" type="text/css">
+    <title>Responsive Images Assignment</title>
+</head>
+    <body>
+        <div class="grid-con center-grid-con">
+            <div class="col-start-2 col-end-4 m-col-start-3 m-col-end-11">
+            <h1>Pick Your Favorite Console!</h1>
+        </div>
+        </div>
+        <section class="grid-con center-grid-con">
+            <h2 class="hidden">Nintendo</h2>
+            <picture class="col-start-2 col-end-4 m-col-span-full l-col-start-3 l-col-end-11">
+                <source srcset="images/nintendo-logo-large.jpg" media="(min-width: 1920px)">
+                <source srcset="images/nintendo-logo-med.jpg" media="(min-width: 768px)">
+                <img src="images/nintendo-logo-small.jpg" alt="The Nintendo logo">
+            </picture>
+        </section>
+        <section id="xbox-image" class="grid-con center-grid-con">
+            <h2 class="hidden">Xbox</h2>
+            <picture class="col-start-2 col-end-4 m-col-span-full l-col-start-3 l-col-end-11">
+                <source srcset="images/xboxlogo-large.jpg" media="(min-width: 1920px)">
+                <source srcset="images/xboxlogo-med.jpg" media="(min-width: 768px)">
+                <img src="images/xboxlogo-small.jpg" alt="The Xbox logo">
+            </picture>
+        </section>
+        <section id="ps-image" class="grid-con center-grid-con">
+            <h2 class="hidden">Playstation</h2>
+            <picture class="col-start-2 col-end-4 m-col-span-full l-col-start-3 l-col-end-11">
+                <source srcset="images/playstation-logo-large.jpg" media="(min-width: 1920px)">
+                <source srcset="images/playstation-logo-med.jpg" media="(min-width: 768px)">
+                <img src="images/playstation-logo-small.jpg" alt="The Playstation logo">
+            </picture>
+        </section>
+        <script src="js/main.js"></script>   
+    </body>
+</html>
